@@ -25,4 +25,15 @@ In the `IPv4` tab if you have a DHCP server in your network then you can leave i
 
 Open your Domain Controller and open `Users and Computers`. Select the users in which you want to give access to connect to the VPN and right click on their user. Go to their properties and under the `Dial In` tab and set the `Network Access Permission` to `Allow`. We're allowing the accounts access manually since there isn't a NPS setup on the network at the moment. 
 
+> Additionally, make sure that ports 1701 TCP, 500 UDP and 4500 UDP are open, as these are the needed ports for L2TP over IPSEC.
+
+### Testing VPN Functionality
+
+Open the VPN windows settings and click on `Add a VPN Connection`.
+
+In `VPN provider` select `Windows (built-in)`--> give the VPN a Connection name --> add the VPN server's IP address --> Under `VPN Type` select `L2TP/IPsec with pre-shared key` --> then enter the pre-shared key that you setup in the VPN server and click on save.
+
+Now you should be able to connect to the VPN you just created.
+
+
 
