@@ -23,6 +23,6 @@ In the `IPv4` tab if you have a DHCP server in your network then you can leave i
 
 ### Configuring User Access
 
-Open your Domain Controller and open `Users and Computers`. Select the users in which you want to give access to connect to the VPN and right click on their user. Go to their properties and under the `Dial In` tab and set the `Network Access Permission` to `Allow`. We're allowing them access manually since there isn't a NPS setup on the network at the moment. 
+Open your Domain Controller and open `Users and Computers`. Select the users in which you want to give access to connect to the VPN and right click on their user. Go to their properties and under the `Dial In` tab and set the `Network Access Permission` to `Allow`. We're allowing the accounts access manually since there isn't a NPS setup on the network at the moment. 
 
 
