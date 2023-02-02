@@ -16,3 +16,13 @@ The red icon should be in front of the server name, which would mean that the VP
 
 Select `Custom Configuration` and check `VPN Access`, hit `finish` and start the service. Now, the green icon should be in front of the hostname. 
 ![image](https://user-images.githubusercontent.com/28829981/216453719-58045ffc-725d-411a-b33f-5d89d04b5c44.png)
+
+Now right click on the server name and go to `properties` and go to `Security` tab. We need to now setup the Preshared Key that'll be used for whoever wants to connect to the VPN. You can use a tool to generate a random Preshared Key.
+
+In the `IPv4` tab if you have a DHCP server in your network then you can leave it to DHCP if not, you will have to enter a static address pool for devices that are using the VPN. Apply and save the changes.
+
+### Configuring User Access
+
+Open your Domain Controller and open `Users and Computers`. Select the users in which you want to give access to connect to the VPN and right click on their user. Go to their properties and under the `Dial In` tab and set the `Network Access Permission` to `Allow`. We're allowing them access manually since there isn't a NPS setup on the network at the moment. 
+
+
