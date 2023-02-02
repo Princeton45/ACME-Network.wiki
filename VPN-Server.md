@@ -19,6 +19,8 @@ Select `Custom Configuration` and check `VPN Access`, hit `finish` and start the
 
 Now right click on the server name and go to `properties` and go to `Security` tab. We need to now setup the Preshared Key that'll be used for whoever wants to connect to the VPN. You can use a tool to generate a random Preshared Key.
 
+> Store this key somewhere secure and make sure not to lose it!
+
 In the `IPv4` tab if you have a DHCP server in your network then you can leave it to DHCP if not, you will have to enter a static address pool for devices that are using the VPN. Apply and save the changes.
 
 ### Configuring User Access
